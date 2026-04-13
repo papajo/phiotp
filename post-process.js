@@ -123,22 +123,6 @@ function fixAllHtmlFiles() {
 }
 
 function cleanUp() {
-  const styleCss = path.join(OUTPUT_DIR, 'wp-content', 'themes', 'phiotp', 'style.css');
-  if (fs.existsSync(styleCss)) {
-    console.log('Removing unused theme style.css...');
-    fs.unlinkSync(styleCss);
-  }
-  
-  const themeDir = path.join(OUTPUT_DIR, 'wp-content', 'themes', 'phiotp');
-  if (fs.existsSync(themeDir)) {
-    const remaining = fs.readdirSync(themeDir, { recursive: true }).filter(f => {
-      const fullPath = path.join(themeDir, f);
-      return fs.statSync(fullPath).isFile();
-    });
-    if (remaining.length === 0 || (remaining.length === 1 && remaining[0].includes('hero-section'))) {
-      // Keep the structure but it's minimal
-    }
-  }
 }
 
 async function main() {
