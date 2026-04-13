@@ -1,0 +1,49 @@
+[11-Apr-2026 18:43:06 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[11-Apr-2026 18:43:06 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[11-Apr-2026 18:43:06 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[11-Apr-2026 18:43:06 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[11-Apr-2026 18:43:06 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[11-Apr-2026 18:43:06 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77
+[11-Apr-2026 18:45:37 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[11-Apr-2026 18:45:37 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[11-Apr-2026 18:45:37 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[11-Apr-2026 18:45:37 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[11-Apr-2026 18:45:37 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[11-Apr-2026 18:45:37 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77
+[11-Apr-2026 18:45:48 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[11-Apr-2026 18:45:48 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[11-Apr-2026 18:45:48 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[11-Apr-2026 18:45:48 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[11-Apr-2026 18:45:48 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[11-Apr-2026 18:45:48 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77
+[11-Apr-2026 18:46:02 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[11-Apr-2026 18:46:02 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[11-Apr-2026 18:46:02 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[11-Apr-2026 18:46:02 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[11-Apr-2026 18:46:02 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[11-Apr-2026 18:46:02 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77
+[11-Apr-2026 18:46:19 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[11-Apr-2026 18:46:19 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[11-Apr-2026 18:46:19 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[11-Apr-2026 18:46:19 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[11-Apr-2026 18:46:19 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[11-Apr-2026 18:46:19 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77
+[11-Apr-2026 18:46:22 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[11-Apr-2026 18:46:22 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[11-Apr-2026 18:46:22 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[11-Apr-2026 18:46:22 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[11-Apr-2026 18:46:22 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[11-Apr-2026 18:46:22 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77
+[11-Apr-2026 23:20:16 UTC] Cron reschedule event error for hook: wp_privacy_delete_old_export_files, Error code: could_not_set, Error message: The cron event list could not be saved., Data: {"schedule":"hourly","args":[],"interval":3600}
+[12-Apr-2026 20:38:40 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[12-Apr-2026 20:38:40 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[12-Apr-2026 20:38:40 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[12-Apr-2026 20:38:40 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[12-Apr-2026 20:38:40 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[12-Apr-2026 20:38:40 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77
+[12-Apr-2026 20:38:45 UTC] PHP Warning:  Undefined property: stdClass::$publish in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 116
+[12-Apr-2026 20:38:45 UTC] PHP Warning:  Undefined property: stdClass::$draft in /Users/padoshi/Local Sites/phiotp/app/public/wp-content/plugins/phiotp-manager/includes/class-admin-page.php on line 119
+[12-Apr-2026 20:38:45 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-wp-walker.php on line 142
+[12-Apr-2026 20:38:45 UTC] PHP Warning:  Attempt to read property "name" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 66
+[12-Apr-2026 20:38:45 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 74
+[12-Apr-2026 20:38:45 UTC] PHP Warning:  Attempt to read property "term_id" on array in /Users/padoshi/Local Sites/phiotp/app/public/wp-includes/class-walker-category-dropdown.php on line 77

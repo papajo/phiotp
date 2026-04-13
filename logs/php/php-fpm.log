@@ -1,0 +1,36 @@
+[04-Apr-2026 15:44:41] NOTICE: fpm is running, pid 50496
+[04-Apr-2026 15:44:41] NOTICE: ready to handle connections
+[04-Apr-2026 15:49:03] NOTICE: Terminating ...
+[04-Apr-2026 15:49:03] NOTICE: Terminating ...
+[04-Apr-2026 15:49:03] NOTICE: exiting, bye-bye!
+[04-Apr-2026 15:49:14] NOTICE: fpm is running, pid 51069
+[04-Apr-2026 15:49:14] NOTICE: ready to handle connections
+[04-Apr-2026 15:49:29] NOTICE: Terminating ...
+[04-Apr-2026 15:49:29] NOTICE: Terminating ...
+[04-Apr-2026 15:49:29] NOTICE: exiting, bye-bye!
+[04-Apr-2026 15:49:34] NOTICE: fpm is running, pid 51163
+[04-Apr-2026 15:49:34] NOTICE: ready to handle connections
+[04-Apr-2026 15:50:08] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:08] ERROR: FPM initialization failed
+[04-Apr-2026 15:50:08] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:08] ERROR: FPM initialization failed
+[04-Apr-2026 15:50:09] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:09] ERROR: FPM initialization failed
+[04-Apr-2026 15:50:09] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:09] ERROR: FPM initialization failed
+[04-Apr-2026 15:50:26] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:26] ERROR: FPM initialization failed
+[04-Apr-2026 15:50:26] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:26] ERROR: FPM initialization failed
+[04-Apr-2026 15:50:27] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:27] ERROR: FPM initialization failed
+[04-Apr-2026 15:50:27] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[04-Apr-2026 15:50:27] ERROR: FPM initialization failed
+[10-Apr-2026 19:42:01] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[10-Apr-2026 19:42:01] ERROR: FPM initialization failed
+[10-Apr-2026 19:42:02] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[10-Apr-2026 19:42:02] ERROR: FPM initialization failed
+[10-Apr-2026 19:42:02] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[10-Apr-2026 19:42:02] ERROR: FPM initialization failed
+[10-Apr-2026 19:42:03] ERROR: Another FPM instance seems to already listen on /Users/padoshi/Library/Application Support/Local/run/oQD4JWwMz/php/php-fpm.socket
+[10-Apr-2026 19:42:03] ERROR: FPM initialization failed
